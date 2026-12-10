@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowforge"
+version = "1.0.0"
+description = "Local workflow automation engine: DAG execution, retries, timeouts, SQLite history and a dashboard — pure Python, zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Marcelo Sampaio" }]
+requires-python = ">=3.11"
+keywords = ["automation", "workflow", "dag", "scheduler", "devops", "cli"]
+
+[project.scripts]
+flowforge = "flowforge.cli:main"
+
+[tool.setuptools]
+packages = ["flowforge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
